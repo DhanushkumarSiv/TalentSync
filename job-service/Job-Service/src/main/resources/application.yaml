@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: Job-Service
+  mongodb:
+    host: ${MONGODB_HOST:localhost}
+    port: ${MONGODB_PORT:27017}
+    database: ${MONGODB_DATABASE:job-db}
+    representation:
+      uuid: standard
+
+server:
+  port: ${SERVER_PORT:8081}

@@ -1,0 +1,11 @@
+package com.web.jobservice.repository;
+
+import com.web.jobservice.entity.Company;
+import org.springframework.data.mongodb.repository.MongoRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.UUID;
+
+@Repository
+public interface CompanyRepository extends MongoRepository<Company, UUID> {
+}
